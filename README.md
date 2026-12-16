@@ -28,4 +28,4 @@ I’m a software engineer with 5+ years of professional experience building Java
 
 **Product & tooling:** React · TypeScript · Next.js · Git · Docker · JUnit · Mockito · pytest · Postman
 
-[Portfolio](https://brian-albert-engineering-portfolio.hectorzeroni240.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/brian-albert-31a416154/)
+[Portfolio](https://brianalbert7.github.io/) · [LinkedIn](https://www.linkedin.com/in/brian-albert-31a416154/)
