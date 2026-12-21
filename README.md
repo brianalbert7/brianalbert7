@@ -16,7 +16,7 @@ I’m a software engineer with 5+ years of professional experience building Java
 
 | Project | What it demonstrates |
 |---|---|
-| [Rental Sync](https://github.com/brianalbert7/rental-sync) | TypeScript, Node.js, iCalendar, safe release approvals, revision-checked storage, retries and reconciliation; 389 tests passing on Node 22 and 24 ([case study](https://brianalbert7.github.io/projects/rental-sync/)) |
+| [Rental Sync](https://github.com/brianalbert7/rental-sync) | TypeScript, Node.js, iCalendar, safe release approvals, revision-checked storage, retries and reconciliation; 389 tests passing on Node 22 and 24 ([case study](https://brianalbert7.github.io/projects/rental-sync/) · [interactive demo](https://brianalbert7.github.io/projects/rental-sync/demo/)) |
 | [AI Support Agent](https://github.com/brianalbert7/ai-support-agent) | Java, Spring Boot, React, PostgreSQL/pgvector, PDF ingestion, document retrieval with citations, and role-based access |
 | Own Your Rental | Full-stack product engineering with TypeScript, Next.js, Supabase and Stripe test workflows; private source |
 
